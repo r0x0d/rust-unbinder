@@ -1,0 +1,7 @@
+*.crate
+*.tar.gz
+*.src.rpm
+# Ignore extracted package source
+unbinder*
+!unbinder*.patch
+!unbinder*.diff
